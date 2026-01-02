@@ -8,6 +8,6 @@ class WelcomeController extends Controller
 {
    public function welcome()
     {
-         return views('welcome');
+         return view('welcome');
     }
 }
